@@ -1,0 +1,34 @@
+Dec 10 06:55:48 server sshd[1234]: Accepted password for admin from 192.168.1.10 port 22 ssh2
+Dec 10 06:56:01 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:02 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:03 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:04 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:05 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:06 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:07 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:08 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:09 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:10 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:11 server sshd[1235]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:12 server sshd[1235]: Failed password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:13 server sshd[1235]: Failed password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:14 server sshd[1235]: Failed password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:15 server sshd[1235]: Failed password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:16 server sshd[1235]: Failed password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:56:20 server sshd[1236]: Accepted password for admin from 203.0.113.45 port 51234 ssh2
+Dec 10 06:57:00 server sudo[1300]: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/bash
+Dec 10 06:57:05 server sudo[1301]: admin : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/passwd root
+Dec 10 07:00:00 server sshd[1400]: Accepted password for blake from 192.168.1.20 port 22 ssh2
+Dec 10 07:01:00 server sshd[1401]: Failed password for invalid user guest from 198.51.100.7 port 43210 ssh2
+Dec 10 07:01:01 server sshd[1401]: Failed password for invalid user guest from 198.51.100.7 port 43210 ssh2
+Dec 10 07:01:02 server sshd[1401]: Failed password for invalid user test from 198.51.100.7 port 43211 ssh2
+Dec 10 07:01:03 server sshd[1401]: Failed password for invalid user test from 198.51.100.7 port 43211 ssh2
+Dec 10 07:01:04 server sshd[1401]: Failed password for invalid user ubuntu from 198.51.100.7 port 43212 ssh2
+Dec 10 07:15:00 server sshd[1500]: Accepted publickey for blake from 192.168.1.20 port 22 ssh2
+Dec 10 07:20:00 server sudo[1600]: blake : TTY=pts/1 ; PWD=/home/blake ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 10 08:00:00 server sshd[1700]: Disconnected from user admin 192.168.1.10 port 22
+Dec 10 08:05:00 server sshd[1800]: Failed password for root from 10.0.0.99 port 12345 ssh2
+Dec 10 08:05:01 server sshd[1800]: Failed password for root from 10.0.0.99 port 12345 ssh2
+Dec 10 08:05:02 server sshd[1800]: Failed password for root from 10.0.0.99 port 12345 ssh2
+Dec 10 08:30:00 server sshd[1900]: Accepted password for blake from 192.168.1.20 port 22 ssh2
+Dec 10 08:35:00 server sudo[2000]: blake : TTY=pts/2 ; PWD=/home/blake ; USER=root ; COMMAND=/bin/cat /etc/shadow
